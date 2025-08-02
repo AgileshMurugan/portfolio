@@ -1,24 +1,24 @@
-import logo from './logo.svg';
 import './App.css';
+import 'bootstrap/dist/css/bootstrap.css';
+import 'bootstrap/dist/js/bootstrap.bundle.min.js';
+import { Home } from './Home/home';
+import { Body } from './Body/body';
+import { Skills } from './Skills/skills';
+import { About } from './About/about';
+import { Footer } from './About/Footer/footer';
+import { Form } from './Form/form';
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <>
+    <Home/>
+    <Body/>
+    <About/>
+    <Skills/>
+    <Form/>
+    <Footer/>
+    </>
+
   );
 }
 
